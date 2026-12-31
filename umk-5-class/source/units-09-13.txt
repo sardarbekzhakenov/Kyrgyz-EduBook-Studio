@@ -1,0 +1,371 @@
+===
+@topic
+Healthy life • Здоровая жизнь
+@objective
+Рассказать о самочувствии, дать совет и объяснить полезные привычки.
+@vocab
+head|голова|баш; tooth|зуб|тиш; throat|горло|тамак (дене мүчөсү); stomach|живот, желудок|ашказан, ич; arm|рука (от плеча)|кол; hand|кисть руки|алакан, кол; leg|нога|бут; back|спина|арка, бел; ear|ухо|кулак; nose|нос|мурун; ill|больной|оорулуу; pain|боль|оору, ооруган жер; headache|головная боль|баш оору; cough|кашель|жөтөл; cold|простуда, холодный|суук тийүү, суук; temperature|температура|температура; medicine|лекарство|дары; nurse|медсестра, медбрат|медайым, медбрат; rest|отдых, отдыхать|эс алуу; sleep|спать, сон|уктоо, уйку; brush|чистить щёткой|щётка менен тазалоо; soap|мыло|самын; towel|полотенце|сүлгү; habit|привычка|адат; exercise|упражнение, зарядка|көнүгүү; strong|сильный|күчтүү; tired|уставший|чарчаган; lie down|ложиться|жатуу; wake up|просыпаться|ойгонуу; should|следует|керек
+@text
+Dear Doctor Asel,
+I always feel tired. I go to bed at midnight because I play games on my phone. I don't have time for breakfast and I often have a headache at school. What should I do?
+Marat, 11
+
+Dear Marat,
+Thank you for your letter. Your body is telling you something! Here is my advice.
+
+First, you should sleep nine or ten hours. Put your phone away one hour before bed. You should go to bed at the same time every day.
+
+Second, you shouldn't go to school without breakfast. Eat porridge, eggs or fruit. Drink water during the day.
+
+Third, move more! Walk to school, ride a bicycle or do exercises in the morning. You should also open the window and let fresh air in.
+
+Don't forget to wash your hands with soap and brush your teeth twice a day.
+
+If you still have headaches after a week, tell your parents and see a doctor. Never take medicine without an adult.
+
+Be healthy!
+Doctor Asel
+@grammar
+Совет: You should sleep more. You shouldn't eat too many sweets. What should I do?
+Самочувствие: I have a headache / a cough / a cold. My leg hurts. My eyes hurt.
+Фразовые глаголы: wake up — просыпаться, get up — вставать, lie down — ложиться, put away — убирать.
+Особое множественное число: tooth — teeth, foot — feet, child — children.
+Приставка un-: healthy — unhealthy, happy — unhappy, kind — unkind.
+@kind
+Диалог
+@track
+At the school nurse
+@lyrics
+Nurse: Hello, Elina. What's the matter?
+Elina: I don't feel well. I have a cough and my throat hurts.
+Nurse: Let me take your temperature. It's thirty-seven point eight.
+Elina: Is that bad?
+Nurse: You have a cold. You should go home and lie down.
+Elina: Should I drink cold water?
+Nurse: No, you shouldn't. Drink warm tea. I'll call your parents.
+Elina: Thank you.
+@tasks
+1. Read the letters. True or false?
+a) Marat goes to bed early. b) Marat has headaches. c) The doctor says: sleep nine or ten hours. d) Children can take medicine without an adult.
+2. Write should or shouldn't.
+a) You ___ brush your teeth. b) You ___ play games at night. c) We ___ wash our hands. d) She ___ go to school with a temperature.
+3. Listen to the dialogue. What hurts? What is the temperature? What should Elina drink?
+4. Write the plural: tooth, foot, child, hand.
+5. Make the opposite with un-: healthy, happy, kind, safe.
+6. Give advice. a) I'm tired. b) I have a cold. c) I'm thirsty.
+7. Role play "At the doctor's" (4–5 lines each).
+8. Habit tracker. For one week mark: sleep, water, exercise, fruit. Tell the class one good habit.
+@home
+Write a letter with advice (30 words) to a friend who is always tired.
+@materials
+Карточки раздела 9, плакат «Части тела», таблица привычек на неделю.
+@plan
+Части тела. Зарядка под команды.
+Самочувствие: What's the matter?
+Чтение: Letters to a doctor. Задание 1.
+should и shouldn't.
+Диалог «At the school nurse».
+Особое множественное число.
+Полезные привычки. Таблица на неделю.
+Фразовые глаголы. Приставка un-.
+Письмо с советом другу.
+Итоги недели привычек. Проверочная работа.
+@support
+Поддержка: карточки «проблема — совет». Усложнение: дать три совета и объяснить причину. Не расспрашивайте детей об их болезнях при классе, используйте вымышленных героев.
+@keys
+1. a) F, b) T, c) T, d) F.
+2. a) should, b) shouldn't, c) should, d) shouldn't.
+3. Her throat. 37.8 °C. Warm tea.
+4. teeth, feet, children, hands.
+5. unhealthy, unhappy, unkind, unsafe.
+6. Возможные ответы: a) You should sleep / rest. b) You should lie down / see a doctor. c) You should drink some water.
+7–8. Ответы учеников.
+===
+@topic
+Sport for everyone • Спорт для всех
+@objective
+Рассказать о видах спорта, сравнить их и поделиться впечатлениями о спорте в Кыргызстане.
+@vocab
+sport|спорт|спорт; football|футбол|футбол; basketball|баскетбол|баскетбол; volleyball|волейбол|волейбол; swimming|плавание|сууда сүзүү; wrestling|борьба|күрөш; skiing|лыжный спорт|лыжа тебүү; horse riding|верховая езда|ат минүү; athlete|спортсмен, спортсменка|спортчу; team|команда|команда; coach|тренер|машыктыруучу; player|игрок|оюнчу; ball|мяч|топ; goal|гол, цель|гол, максат; medal|медаль|медаль; winner|победитель|жеңүүчү; competition|соревнование|мелдеш; win|выигрывать|жеңүү; lose|проигрывать|утулуу; run|бегать|чуркоо; jump|прыгать|секирүү; throw|бросать|ыргытуу; catch|ловить|кармоо; fast|быстрый, быстро|тез; slow|медленный|жай; difficulty|трудность|кыйынчылык; dangerous|опасный|коркунучтуу; exciting|захватывающий|толкундандырган; fair play|честная игра|таза оюн; practise|тренироваться|машыгуу
+@text
+Kyrgyz people love sport. Football, volleyball and wrestling are very popular. Many children start wrestling when they are seven or eight. Aisuluu Tynybekova is a famous wrestler from Kyrgyzstan. She won medals at the Olympic Games. Many girls and boys want to be like her.
+
+The World Nomad Games started in Kyrgyzstan in 2014, near Lake Issyk-Kul. Athletes from many countries came to the lake. There were traditional sports: horse games, wrestling and archery.
+
+Are you looking for a sport? Swimming is safer than horse riding. Basketball is faster than chess, but chess is more difficult for me! Skiing is more expensive than running. You only need good shoes to run. For my brother football is better than tennis because he likes playing in a team.
+
+Some athletes use a wheelchair or cannot see, and they win medals too. Sport is for everyone. It is good to win, but it is more important to play fair. If your friend loses, say, "Well done! Good game!"
+@grammar
+Сравнение двух предметов. Короткие слова: fast — faster, safe — safer, big — bigger, easy — easier.
+Длинные слова: more dangerous, more expensive.
+Особые формы: good — better, bad — worse, far — farther.
+than — чем: Football is faster than chess.
+can / can't: I can swim. She can't ski. Can you ride a horse?
+Наречия на -ly: quick — quickly, slow — slowly. Но: fast — fast.
+@kind
+Песня
+@track
+Play fair
+@lyrics
+Run and jump and catch the ball,
+There's a sport here for us all.
+Faster, higher, side by side,
+Every try can bring us pride.
+Win or lose, we shake a hand,
+Playing fair is where we stand!
+@tasks
+1. Read and answer.
+a) What sports are popular in Kyrgyzstan? b) When did the World Nomad Games start? c) Why does the brother like football? d) What can you say to a friend who loses?
+2. Write the comparative: fast, big, easy, dangerous, good, bad.
+3. Complete with than.
+a) Skiing is ___ (expensive) running. b) A horse is ___ (fast) a bicycle. c) Swimming is ___ (safe) wrestling.
+4. Compare two sports. Write four sentences.
+5. Class survey: What can you do? Can you swim / ski / ride a horse? Say: Eight pupils can…
+6. Sing or say the song. Find the words that rhyme with ball, side, hand.
+7. Choose the odd word: a) football, volleyball, medal b) run, jump, team c) coach, player, fast
+8. Speak for one minute about your favourite sport or athlete.
+@home
+Make a fact file about an athlete from Kyrgyzstan: name, sport, medals, why I like this person.
+@materials
+Карточки раздела 10, мягкий мяч, портреты спортсменок и спортсменов Кыргызстана.
+@plan
+Виды спорта. Игра с мячом и словами.
+can / can't: что мы умеем?
+Чтение: Sport in Kyrgyzstan. Задание 1.
+Сравнительная степень коротких слов.
+Сравнительная степень длинных слов. better, worse.
+Песня «Play fair».
+Всемирные игры кочевников. Национальные игры.
+Наречия на -ly.
+Устный рассказ о любимом спорте.
+Fact file о спортсмене. Проверочная работа.
+@support
+Поддержка: таблица сравнений с образцами. Усложнение: сравнить три вида спорта. Дети с инвалидностью участвуют в играх с понятными и доступными правилами.
+@keys
+1. a) Football, volleyball, wrestling. b) In 2014. c) He likes playing in a team. d) Well done! Good game!
+2. faster, bigger, easier, more dangerous, better, worse.
+3. a) more expensive than, b) faster than, c) safer than.
+4–5. Ответы учеников.
+6. ball — all, side — pride, hand — stand.
+7. a) medal, b) team, c) fast.
+8. Ответы учеников.
+===
+@topic
+My Kyrgyzstan • Мой Кыргызстан
+@objective
+Представить свою страну: столицу, природу, символы и достопримечательности.
+@vocab
+capital|столица|борбор шаар; flag|флаг|желек; anthem|гимн|гимн; citizen|гражданин, гражданка|жаран; people|люди, народ|адамдар, эл; language|язык|тил; mountain|гора|тоо; lake|озеро|көл; river|река|дарыя; valley|долина|өрөөн; forest|лес|токой; waterfall|водопад|шаркыратма; peak|пик, вершина|чоку; map|карта|карта; north|север|түндүк; south|юг|түштүк; east|восток|чыгыш; west|запад|батыш; border|граница|чек ара; tower|башня|мунара; ancient|древний|байыркы; famous|знаменитый|атактуу; high|высокий (о горе)|бийик; deep|глубокий|терең; tourist|турист|турист; guide|гид, проводник|гид, жол көрсөтүүчү; tradition|традиция|салт; horse|лошадь|жылкы, ат; eagle|беркут, орёл|бүркүт; proud|гордый|сыймыктанган
+@text
+Kyrgyzstan is a beautiful country in Central Asia. It is a land of mountains, lakes and rivers. Bishkek is the capital and the biggest city. Osh is one of the oldest cities in Central Asia. It is in the south of the country.
+
+Our flag is red with a yellow sun. In the centre of the sun you can see a tunduk, the top of a yurt. It is a symbol of home and family.
+
+The highest mountain in Kyrgyzstan is Jengish Chokusu. It is 7,439 metres high. The most famous lake is Issyk-Kul. It is one of the deepest lakes in the world. Its name means "warm lake" because it does not freeze in winter. Near the town of Tokmok you can see the ancient Burana Tower. In Arslanbob there is a big walnut forest and a waterfall.
+
+People of many nationalities live in Kyrgyzstan: Kyrgyz, Uzbeks, Russians, Dungans, Uighurs, Tajiks and others. They speak different languages and have different traditions, but they all have one home.
+
+Tourists come here to ride horses, walk in the mountains and sleep in yurts. If you are a good guide, tell them about nature and ask them to take their rubbish home. I am proud of my country. I want to keep it clean and beautiful for everybody.
+@grammar
+Превосходная степень — самый: the + -est: the highest, the biggest, the oldest.
+Длинные слова: the most famous, the most beautiful.
+Особые формы: good — the best, bad — the worst.
+Артикли. Без the: Kyrgyzstan, Bishkek, Lake Issyk-Kul, Asia. С the: the Naryn River, the Tien Shan, the United Kingdom.
+Стороны света: in the north, in the south.
+@kind
+Диалог
+@track
+A guide for one day
+@lyrics
+Tourist: What is the best place for a holiday in Kyrgyzstan?
+Sezim: I think it's Issyk-Kul. It's the most famous lake here.
+Tourist: Is the water cold?
+Sezim: In summer it's warm. You can swim.
+Tourist: What can I see in the mountains?
+Sezim: Horses, rivers and sometimes eagles!
+Tourist: That's wonderful! What should I take?
+Sezim: Take warm clothes. The nights are cold. And please don't leave rubbish.
+@tasks
+1. Read the text and complete.
+a) The capital is ___. b) The highest mountain is ___. c) Issyk-Kul means "___". d) The ancient tower is near ___.
+2. What is in the centre of the flag? What does it mean?
+3. Write the superlative: high, old, big, famous, beautiful, good.
+4. Write the or – (no article).
+a) ___ Kyrgyzstan b) ___ Tien Shan c) ___ Bishkek d) ___ Naryn River
+5. Look at a map. Say: Osh is in the south. Talas is in the… Karakol is in the…
+6. Listen to the dialogue. What can the tourist see? What should the tourist take?
+7. Quiz. Write three questions about Kyrgyzstan with the biggest / the highest / the most… Ask another group.
+8. Project: make a travel leaflet about your region. Write six sentences and draw a map.
+@home
+Write an email (30 words) to a friend from Britain. Invite your friend to Kyrgyzstan. What can you see and do together?
+@materials
+Карточки раздела 11, карта Кыргызстана, изображение флага, листы А4 для буклетов.
+@plan
+Карта страны. Стороны света.
+Символы Кыргызстана.
+Чтение: My country (ознакомительное). Задания 1 и 2.
+Превосходная степень коротких слов.
+Превосходная степень длинных слов. the best, the worst.
+Артикль the с географическими названиями.
+Диалог «A guide for one day».
+Народы и традиции Кыргызстана. Один общий дом.
+Викторина о стране (связь с географией).
+Буклет о своём регионе. Проверочная работа.
+@support
+Поддержка: карта с подписями и шаблон буклета. Усложнение: провести экскурсию на 10 фраз. Предложите детям разных народов рассказать о традиции, если они хотят.
+@keys
+1. a) Bishkek, b) Jengish Chokusu, c) warm lake, d) Tokmok.
+2. A tunduk, the top of a yurt. It is a symbol of home and family.
+3. the highest, the oldest, the biggest, the most famous, the most beautiful, the best.
+4. a) –, b) the, c) –, d) the.
+5. Talas is in the north-west (принимается west). Karakol is in the east.
+6. Horses, rivers and eagles. Warm clothes.
+7–8. Ответы учеников.
+===
+@topic
+Let's travel! • Поехали!
+@objective
+Рассказать о планах на поездку, выбрать транспорт, купить билет и прочитать расписание.
+@vocab
+travel|путешествовать|саякаттоо; trip|поездка|сапар; bus|автобус|автобус; train|поезд|поезд; plane|самолёт|учак; car|машина|машина; ship|корабль|кеме; station|вокзал, станция|вокзал; airport|аэропорт|аэропорт; passport|паспорт|паспорт; suitcase|чемодан|чемодан; backpack|рюкзак|рюкзак; hotel|гостиница|мейманкана; tent|палатка|чатыр (палатка); beach|пляж|пляж; sea|море|деңиз; island|остров|арал; leave|уезжать, покидать|кетүү; arrive|прибывать|келүү; stay|останавливаться, жить|токтоо, калуу; visit|посещать|баруу, зыяратка баруу; pack|упаковывать|жыйноо; fly|летать|учуу; drive|вести машину|айдоо; comfortable|удобный|ыңгайлуу; journey|путешествие, путь|жол, сапар; driver|водитель|айдоочу; seat|место, сиденье|орун; tomorrow|завтра|эртең; return|возвращаться|кайтып келүү
+@text
+Hi, Emma!
+How are you? I have got great news! Our class is going on a trip next week. We are leaving on Friday morning. We are travelling to Cholpon-Ata by bus. The journey takes about four hours.
+
+On Friday afternoon we are visiting an open-air museum. There are very old pictures on the stones there. On Saturday we are walking in the mountains with a guide. In the evening we are singing songs near the lake. We are staying in a small hotel and we are returning on Sunday.
+
+I am packing my backpack now. I am taking a jacket, comfortable shoes, a hat, a bottle of water and my camera. My father says, "The mountains are cold at night. Take a warm jumper!"
+
+Our teacher gave us some safety rules: stay with the group, wear your seat belt and always tell an adult where you are going.
+
+What are you doing at the weekend? Are you travelling? Please write to me soon!
+
+Love,
+Aiperi
+@grammar
+Present Continuous для планов, о которых уже договорились:
+We are leaving on Friday. She is flying to London tomorrow. What are you doing at the weekend?
+Как? by bus, by train, by car, by plane. Но: on foot.
+Когда? tomorrow, next week, on Sunday, at 9 o'clock.
+arrive at the station / at the airport, arrive in Osh / in London.
+Инфинитив цели: I'm going to the station to buy a ticket.
+@kind
+Диалог
+@track
+Two tickets, please
+@lyrics
+Boy: Two tickets to Balykchy, please.
+Cashier: When are you travelling?
+Boy: Tomorrow morning.
+Cashier: There is a train at 6:40 and a bus at 8:15.
+Boy: The bus, please. What time does it arrive?
+Cashier: At eleven thirty. Your seats are seven and eight.
+Boy: How much are the tickets?
+Cashier: Six hundred soms for two. Have a good trip!
+@tasks
+1. Read the letter and answer.
+a) When are they leaving? b) How are they travelling? c) What are they doing on Saturday? d) What is Aiperi packing?
+2. Write the Present Continuous.
+a) We ___ (fly) to Osh tomorrow. b) She ___ (visit) her aunt on Sunday. c) ___ they ___ (stay) in a hotel? d) I ___ (not travel) next week.
+3. Now or plan? a) I'm packing my bag now. b) We're leaving on Friday. c) Look! The bus is arriving.
+4. Listen to the dialogue. Write: bus time, arrival time, seats, price for two.
+5. Read the timetable. OSH FLIGHTS: A 07:20 – 08:05; B 13:10 – 13:55; C 19:40 – 20:25. You must be in Osh before two o'clock, but you can't leave before ten. Which flight is good for you?
+6. Compare: bus, train, plane. Use faster, cheaper, more comfortable.
+7. Write in or at: a) arrive ___ Karakol b) arrive ___ the airport c) arrive ___ school
+8. Plan a class trip in groups: where, when, how, what you are taking. Present your plan.
+@home
+Write a letter to a friend about your plans for the weekend (30 words). Use the letter from the text as a model.
+@materials
+Карточки раздела 12, расписание автобусов, шаблон личного письма.
+@plan
+Виды транспорта. Как ты едешь в школу?
+Собираем рюкзак. Что взять с собой?
+Чтение: Aiperi's letter. Задание 1.
+Present Continuous для планов.
+Сейчас или план? Различаем значения.
+Диалог «Two tickets, please».
+Читаем расписание (функциональная грамотность).
+Предлоги by, at, in. Инфинитив цели.
+Письмо другу по образцу.
+Проект «Class trip». Проверочная работа.
+@support
+Поддержка: план поездки в таблице. Усложнение: сравнить два маршрута по цене и времени. Не все семьи путешествуют: предлагайте воображаемые поездки.
+@keys
+1. a) On Friday morning. b) By bus. c) They are walking in the mountains and singing songs near the lake. d) Her backpack.
+2. a) are flying, b) is visiting, c) Are … staying, d) am not travelling.
+3. a) now, b) plan, c) now.
+4. 8:15; 11:30; seats 7 and 8; 600 soms.
+5. Flight B.
+6. Возможный ответ: The plane is faster than the bus. The bus is cheaper than the plane.
+7. a) in, b) at, c) at.
+8. Ответы учеников.
+===
+@topic
+Welcome to the UK • Знакомьтесь: Великобритания
+@objective
+Рассказать о географии и достопримечательностях Великобритании, говорить о прошлом с was / were и правильными глаголами.
+@vocab
+England|Англия|Англия; Scotland|Шотландия|Шотландия; Wales|Уэльс|Уэльс; Northern Ireland|Северная Ирландия|Түндүк Ирландия; king|король|король, падыша; queen|королева|королева, ханыша; castle|замок|сепил; palace|дворец|сарай (хан сарайы); bell|колокол, звонок|коңгуроо; clock|часы (настенные, башенные)|саат; century|век|кылым; building|здание|имарат; double-decker|двухэтажный автобус|эки кабаттуу автобус; weather|погода|аба ырайы; foggy|туманный|тумандуу; sheep|овца, овцы|кой; hill|холм|дөбө; ocean|океан|океан; sight|достопримечательность|көрүнүктүү жай; gallery|галерея|галерея; yesterday|вчера|кечээ; ago|тому назад|мурун; start|начинать|баштоо; finish|заканчивать|бүтүрүү; open|открывать|ачуу; close|закрывать|жабуу; walk|ходить пешком|басуу; look at|смотреть на|кароо; crown|корона|таажы; symbol|символ|символ, белги
+@text
+The United Kingdom, or the UK, is a country in the north-west of Europe. It is on islands. There are four parts in the UK: England, Scotland, Wales and Northern Ireland. The capital of the UK is London. Edinburgh is the capital of Scotland, Cardiff is the capital of Wales and Belfast is the capital of Northern Ireland.
+
+The highest mountain in the UK is Ben Nevis in Scotland. It is 1,345 metres high. Our mountains are much higher! The weather in the UK often changes. It can be sunny in the morning and rainy in the afternoon, so many people carry an umbrella.
+
+Last summer my aunt Gulnara was in London. She stayed there for a week. On the first day she visited the Tower of London. It is a very old castle. Kings and queens lived there many centuries ago. Then she walked across Tower Bridge and looked at the River Thames. She listened to Big Ben. Big Ben is the name of the bell in the famous clock tower.
+
+The next day it was foggy, so she visited a gallery. In the evening she travelled on a red double-decker bus. "People were polite," she says. "They always queued at the bus stop. But I missed my family and our bread!"
+@grammar
+Прошедшее время глагола be: I / he / she / it was, we / you / they were.
+She was in London. We weren't at home. Were you tired? — Yes, I was.
+Past Simple правильных глаголов: + -ed: visit — visited, live — lived, stop — stopped, carry — carried.
+Чтение -ed: [t] walked, [d] stayed, [ɪd] visited.
+Слова-подсказки: yesterday, last week, two days ago, in 2014.
+@kind
+Диалог
+@track
+How was your trip?
+@lyrics
+Ilim: Hi, Sofia! Where were you last week?
+Sofia: I was in Edinburgh with a school group.
+Ilim: How was the weather?
+Sofia: It was windy and cold, but we were happy.
+Ilim: What did you visit?
+Sofia: We visited an old castle and a museum.
+Ilim: Were there many people?
+Sofia: Yes, there were. The guide was very funny. I loved it!
+@tasks
+1. Match: England, Scotland, Wales, Northern Ireland — Cardiff, Belfast, London, Edinburgh.
+2. Read and answer.
+a) What is Ben Nevis? b) How long did Aunt Gulnara stay in London? c) What is Big Ben? d) Why did she visit a gallery?
+3. Write was or were.
+a) I ___ at home yesterday. b) They ___ in the park. c) ___ the weather good? d) We ___ not tired.
+4. Write the past form: visit, live, stop, walk, carry, open.
+5. Read aloud. Put the verbs in three groups [t], [d], [ɪd]: walked, stayed, visited, looked, lived, started.
+6. Listen to the dialogue. Where was Sofia? What was the weather like?
+7. Compare Kyrgyzstan and the UK: capital, mountain, sea, weather. Write five sentences.
+8. Ask your partner: Where were you yesterday at 5 o'clock? Was it interesting?
+@home
+Write 30 words about yesterday. Use was, were and four verbs with -ed.
+@materials
+Карточки раздела 13, карта Великобритании, таблица чтения -ed, контрольная работа 3.
+@plan
+Карта Великобритании. Четыре части страны.
+Чтение: The UK (ознакомительное). Задания 1 и 2.
+was и were.
+Лондон: известные места.
+Past Simple правильных глаголов.
+Чтение окончания -ed.
+Диалог «How was your trip?».
+Кыргызстан и Великобритания: сравниваем.
+Повторение разделов 9–13.
+Суммативная работа 3 (разделы 9–13).
+@support
+Поддержка: немая карта с первыми буквами названий. Усложнение: мини-экскурсия по Лондону. Сравниваем страны с уважением, без «лучше» и «хуже».
+@keys
+1. England — London; Scotland — Edinburgh; Wales — Cardiff; Northern Ireland — Belfast.
+2. a) The highest mountain in the UK. b) For a week. c) The bell in the famous clock tower. d) Because it was foggy.
+3. a) was, b) were, c) Was, d) were.
+4. visited, lived, stopped, walked, carried, opened.
+5. [t] walked, looked; [d] stayed, lived; [ɪd] visited, started.
+6. In Edinburgh. It was windy and cold.
+7–8. Ответы учеников.
