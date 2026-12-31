@@ -1,0 +1,40 @@
+{
+  "school": "",
+  "author": "",
+  "subject": "Английский язык",
+  "grade": "5",
+  "year": "2026–2027",
+  "goal": "Описывать природу Кыргызстана на английском языке.",
+  "outcomes": "Назвать три объекта и составить короткий диалог.",
+  "resources": "",
+  "lessons": [
+    {
+      "topic": "At the lake • У озера",
+      "theory": "We stand by Lake Issyk-Kul. The water is blue. A small bird flies over the lake.\n\nкөл — озеро — lake\nтоо — гора — mountain\nкуш — птица — bird\n\nBlue lake, bright sky,\nLittle wings go sailing by.\nSnowy peaks and silver light,\nWave to me before the night.",
+      "tasks": "1. Найди в тексте слово «птица».\n2. What colour is the water?\n3. Прочитай припев в парах и подчеркни названия природных объектов.",
+      "home": "Нарисуй вид на озеро и подпиши три предмета.",
+      "hours": "1",
+      "date": "",
+      "objective": "Понять описание озера и назвать три объекта.",
+      "materials": "Карта Кыргызстана, карточки, текст песни.\nLake and sky\nhttps://raw.githubusercontent.com/sardarbekzhakenov/english-song-3d-studio/main/media/lake.mp3",
+      "plan": "5 мин — найти озеро на карте.\n10 мин — прочитать текст.\n10 мин — повторить припев.\n15 мин — работа в парах.\n5 мин — проверить ответы.",
+      "support": "Предложите карточки с переводом или попросите расширить описание.",
+      "criteria": "По баллу за верный ответ в заданиях 1 и 2, один балл за два названия в припеве.",
+      "keys": "1. Bird. 2. Blue. 3. Например, lake и sky."
+    },
+    {
+      "topic": "On the trail • На тропе",
+      "theory": "A path goes up the hill. We can see a river below.\n\nжол — дорога — road\nдарыя — река — river\n\nAida: Can you see the river?\nTim: Yes, it is below us.\nAida: Let’s draw it on our map.",
+      "tasks": "Послушай диалог или прочитай его с одноклассником. Где находится река? Разыграйте похожую сцену.",
+      "home": "Запиши две реплики о родном городе или селе.",
+      "hours": "1",
+      "date": "",
+      "objective": "Ответить на вопрос о расположении объекта.",
+      "materials": "Where is the river?",
+      "plan": "Словарь, чтение по ролям, свой диалог, обратная связь.",
+      "support": "",
+      "criteria": "1 балл за понимание места, 2 балла за связный обмен репликами.",
+      "keys": "The river is below them."
+    }
+  ]
+}

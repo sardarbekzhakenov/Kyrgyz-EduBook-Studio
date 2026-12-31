@@ -6,6 +6,10 @@ An offline-first authoring toolkit for school textbooks in Kyrgyzstan. Prepare a
 
 [Скачать проект ZIP](https://github.com/sardarbekzhakenov/english-song-3d-studio/archive/refs/heads/main.zip) · [Студия песен](SONGS.md) · [Руководство по УМК](umk/README.md)
 
+## Готовые проекты для занятий
+
+[Открыть комплект «По тропам Кыргызстана»](examples/README.md) · [Учебник](examples/edubook.json) · [УМК](examples/course.json) · [Текст с таймингом](examples/lake.lrc) · [QR для печати](examples/lake.svg)
+
 ## Начало работы
 
 Распакуйте **всю папку**. Откройте **index.html** в современном браузере. Установки приложений, учётной записи и API-ключа не требуется. Ссылки на внешние материалы требуют интернета.
@@ -67,7 +71,10 @@ Run the following from the repository root with Node.js 18+.
 ~~~sh
 node tests/book.cjs
 node tests/check.cjs
+node examples/build.cjs --check
 ~~~
+
+Optional QR round-trip test on Linux with Node.js, Python 3 and libzbar.so.0 — run `python tests/qr.py`.
 
 Browser checks use Python 3.10+, Playwright and Chromium. Install with `python -m pip install playwright` and `python -m playwright install chromium`, then run `python tests/smoke.py`. Use a test profile. Verify microphone access, PDF layout and printed codes on the actual classroom devices before distribution.
 
