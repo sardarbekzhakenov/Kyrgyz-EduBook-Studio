@@ -5,6 +5,7 @@
 <main>
 <header class="row spread"><div><small>СТУДИЯ • АНГЛИЙСКИЙ ЯЗЫК</small><h1>Репетиция песни</h1></div>
 <div class="row"><button id="demo">Демо без звука</button><button class="primary" id="choose">＋ Открыть аудио</button><input hidden type="file" accept="audio/*" id="audioFile" style="display:none"></div></header>
+<div class="row" style="margin-bottom:18px"><label for="unit"><b>Steps to English 5</b></label><select id="unit" style="width:auto;max-width:100%"><option value="">Выберите раздел</option></select><button id="useUnit">Открыть песню</button><small>17 текстов · 4 фонограммы без вокала</small></div>
 <div class="grid">
 <section class="card">
 <canvas id="scene" width="1280" height="720" aria-label="Анимированный пейзаж с текстом песни"></canvas>
@@ -23,4 +24,4 @@
 <textarea rows="5" id="editor" aria-label="Текст и перевод" spellcheck="false"></textarea>
 <div class="row gap"><button id="apply" class="primary">Применить</button><button id="stamp">Метка на курсоре</button><button id="save">↓ LRC</button></div>
 <output id="notice" class="gap"></output></details></section></div></main>
-<script src="studio.js"></script></html>
+<script src="media/units.js"></script><script src="studio.js"></script></html>
