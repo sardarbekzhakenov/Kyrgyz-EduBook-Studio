@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Song 3D Studio</title><link rel="stylesheet" href="style.css">
+<nav><b><i>♫</i>English Song 3D Studio</b><a href="umk/index.html">Конструктор УМК ↗</a></nav>
+<main>
+<header class="row spread"><div><small>СТУДИЯ • АНГЛИЙСКИЙ ЯЗЫК</small><h1>Репетиция песни</h1></div>
+<div class="row"><button id="demo">Демо без звука</button><button class="primary" id="choose">＋ Открыть аудио</button><input hidden type="file" accept="audio/*" id="audioFile" style="display:none"></div></header>
+<div class="grid">
+<section class="card">
+<canvas id="scene" width="1280" height="720" aria-label="Анимированный пейзаж с текстом песни"></canvas>
+<div class="row"><time id="now">0:00</time><input type="range" id="seek" min="0" max="20" step=".01" value="0" aria-label="Позиция"><time id="end">0:20</time></div>
+<div class="row spread"><button class="primary" id="play">▶ Старт</button><button id="loop">↻ Строка</button>
+<select id="speed" style="width:auto" aria-label="Скорость"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select>
+<button id="full">На весь экран</button></div>
+<div class="row gap"><label style="flex:1">Пейзаж<select id="palette"><option>Фиолетовые горы</option><option>Северное сияние</option><option>Медный закат</option></select></label>
+<label style="flex:1">Текст<select id="mode"><option>С переводом</option><option>Только английский</option><option>Пропуски слов</option></select></label></div>
+<output id="track">Демо • 20 секунд без звука. Откройте свой аудиофайл для репетиции.</output>
+</section>
+<section class="card"><div class="row spread"><h2>Текст и тайминг</h2><button id="load">Импорт LRC</button><input type="file" id="lrc" accept=".txt,.lrc" style="display:none"></div>
+<small>Нажмите строку для перехода к ней.</small><div id="lines"></div>
+<details open><summary>Редактор строк</summary>
+<p class="hint gap">Время [мм:сс.xx] и перевод после | необязательны. Без меток строки распределятся равномерно.</p>
+<textarea rows="5" id="editor" aria-label="Текст и перевод" spellcheck="false"></textarea>
+<div class="row gap"><button id="apply" class="primary">Применить</button><button id="stamp">Метка на курсоре</button><button id="save">↓ LRC</button></div>
+<output id="notice" class="gap"></output></details></section></div></main>
+<script src="studio.js"></script></html>
