@@ -14,6 +14,25 @@ with sync_playwright() as pw, TemporaryDirectory() as tmp:
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("dialog", lambda d: d.accept())
     page.goto((root / "index.html").as_uri())
+    assert page.locator(".sheet").count() == 3
+    assert page.locator(".resource svg").count() == 1
+    assert page.locator(".resource audio").count() == 1
+    page.locator("#tabs button").nth(2).click()
+    page.fill("#field-keys", "HIDDEN KEY")
+    page.select_option("#edition", index=2)
+    assert "HIDDEN KEY" in page.inner_text("#paper")
+    page.select_option("#edition", index=0)
+    with page.expect_download() as event:
+        page.click("#html")
+    html = event.value.path().read_text()
+    assert "HIDDEN KEY" not in html and "data:audio/mpeg" in html
+    with page.expect_download() as event:
+        page.click("#course")
+    course = event.value.path()
+    page.goto((root / "umk/index.html").as_uri())
+    page.set_input_files("#file", course)
+    page.wait_for_selector("#paper >> text=HIDDEN KEY")
+    page.goto((root / "songs.html").as_uri())
     page.wait_for_selector("#lines .active")
     assert page.locator("#lines button").count() == 5
     page.click("#play")
@@ -43,7 +62,7 @@ with sync_playwright() as pw, TemporaryDirectory() as tmp:
     assert "[00:01.00]Two | Два" in event.value.path().read_text()
     page.set_input_files("#lrc", event.value.path())
     page.wait_for_function("document.querySelector('#editor').value.startsWith('[00:00')")
-    page.click("nav a")
+    page.click("nav a[href*=umk]")
     assert page.locator("tr").count() == 3
     page.click("#add")
     page.fill("#topic", "Тема <b>пример</b>")
@@ -60,14 +79,14 @@ with sync_playwright() as pw, TemporaryDirectory() as tmp:
     page.click("#fresh")
     assert page.locator("tr").count() == 2
     page.set_input_files("#file", backup)
-    page.wait_for_selector("text=SECRET")
+    page.wait_for_selector("#paper >> text=SECRET")
     page.select_option("#view", index=1)
     assert "SECRET" not in page.inner_text("#paper")
     assert len(page.pdf(prefer_css_page_size=True)) > 1000
     with page.expect_download() as event:
         page.click("#export")
     assert "SECRET" not in event.value.path().read_text()
-    for app in ["index.html", "umk/index.html"]:
+    for app in ["index.html", "songs.html", "umk/index.html"]:
         page.set_viewport_size({"width": 375, "height": 812})
         page.goto((root / app).as_uri())
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), app
