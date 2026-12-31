@@ -14,7 +14,7 @@ function exampleBook(){
     lessons:[
       {...chapter(),topic:'At the lake • У озера',theory:'We stand by Lake Issyk-Kul. The water is blue. A small bird flies over the lake.\n\nкөл — озеро — lake\nтоо — гора — mountain\nкуш — птица — bird',
         tasks:'1. Найди в тексте слово «птица».\n2. What colour is the water?\n3. Прочитай припев в парах и подчеркни названия природных объектов.',
-        home:'Нарисуй вид на озеро и подпиши три предмета.',track:'Lake and sky',audio:lakeSample,url:'https://raw.githubusercontent.com/sardarbekzhakenov/english-song-3d-studio/main/media/lake.mp3',lyrics:'Blue lake, bright sky,\nLittle wings go sailing by.\nSnowy peaks and silver light,\nWave to me before the night.',
+        home:'Нарисуй вид на озеро и подпиши три предмета.',track:'Lake and sky',audio:lakeSample,url:'https://raw.githubusercontent.com/sardarbekzhakenov/Kyrgyz-EduBook-Studio/main/media/lake.mp3',lyrics:'Blue lake, bright sky,\nLittle wings go sailing by.\nSnowy peaks and silver light,\nWave to me before the night.',
         objective:'Понять описание озера и назвать три объекта.',materials:'Карта Кыргызстана, карточки, текст песни.',
         plan:'5 мин — найти озеро на карте.\n10 мин — прочитать текст.\n10 мин — повторить припев.\n15 мин — работа в парах.\n5 мин — проверить ответы.',
         support:'Предложите карточки с переводом или попросите расширить описание.',criteria:'По баллу за верный ответ в заданиях 1 и 2, один балл за два названия в припеве.',keys:'1. Bird. 2. Blue. 3. Например, lake и sky.'},

@@ -1,6 +1,6 @@
 # По тропам Кыргызстана • 5 класс
 
-Скачайте [архив проекта](https://github.com/sardarbekzhakenov/english-song-3d-studio/archive/refs/heads/main.zip) и распакуйте его. Перед открытием примера сохраните текущую работу в JSON.
+Скачайте [архив проекта](https://github.com/sardarbekzhakenov/Kyrgyz-EduBook-Studio/archive/refs/heads/main.zip) и распакуйте его. Перед открытием примера сохраните текущую работу в JSON.
 
 | Файл | Как использовать |
 | --- | --- |

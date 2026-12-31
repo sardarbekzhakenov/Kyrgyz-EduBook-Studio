@@ -2,11 +2,44 @@
 
 **Кыргызстан мектептери үчүн окуу китептери жана окуу-методикалык комплекстер.**
 
-An offline-first authoring toolkit for school textbooks in Kyrgyzstan. Prepare a student book, workbook and teacher’s guide from the same chapters. Add illustrations, original song lyrics, recordings and printable QR codes. The editor interface is in Russian. Publication headings are available in Kyrgyz, Russian and English.
+[Открыть редактор](https://sardarbekzhakenov.github.io/Kyrgyz-EduBook-Studio/) · [Студия песен](https://sardarbekzhakenov.github.io/Kyrgyz-EduBook-Studio/songs.html) · [Конструктор УМК](https://sardarbekzhakenov.github.io/Kyrgyz-EduBook-Studio/umk/) · [Скачать ZIP](https://github.com/sardarbekzhakenov/Kyrgyz-EduBook-Studio/archive/refs/heads/main.zip)
 
-[Скачать проект ZIP](https://github.com/sardarbekzhakenov/english-song-3d-studio/archive/refs/heads/main.zip) · [Студия песен](SONGS.md) · [Руководство по УМК](umk/README.md)
+Create illustrated textbooks, workbooks and teacher guides for schools in Kyrgyzstan. The editor runs in the browser and works offline after download. The interface is in Russian, with publication headings in Kyrgyz, Russian and English.
 
-## Готовые проекты для занятий
+![Редактор и обложка учебника «По тропам Кыргызстана»](docs/screenshots/book.jpg)
+
+## Steps to English 5 · Английский язык для 5-го класса
+
+[Открыть комплект для апробации](umk-5-class/README.md) · **17 разделов · 170 уроков · 34 недели · целевой уровень A2**
+
+В курсе 510 словарных единиц с переводами на русский и кыргызский языки. В каждом разделе десять уроков. Перед использованием учителю стоит проверить переводы, распределение часов и соответствие программе школы.
+
+| Задача | Материалы |
+| --- | --- |
+| Подготовить занятие | [Учебник](umk-5-class/pdf/textbook.pdf) · [Рабочая тетрадь](umk-5-class/pdf/workbook.pdf) · [Карточки](umk-5-class/pdf/flashcards.pdf) |
+| Составить расписание | [Программа](umk-5-class/pdf/programme.pdf) · [План на 170 уроков](umk-5-class/pdf/calendar-plan.pdf) · [Таблица CSV](umk-5-class/calendar-plan.csv) |
+| Подготовить проверочную работу | [Задания](umk-5-class/pdf/tests-pupil.pdf) · [Книга учителя](umk-5-class/pdf/teacher-book.pdf) · [Ключи и тексты для аудирования](umk-5-class/pdf/tests-teacher.pdf) |
+| Изменить курс | [Проект учебника](umk-5-class/edubook.json) · [Проект УМК](umk-5-class/course.json) · [Исходные материалы](umk-5-class/source/) |
+
+**Для учителя.** Скачайте ZIP и распакуйте его. В редакторе нажмите «Открыть JSON» и выберите `umk-5-class/edubook.json`. Для календарного плана откройте `umk-5-class/course.json` в конструкторе УМК. Сохраните текущий черновик перед заменой.
+
+Ключи к заданиям и файлы авторских проектов общедоступны. Для оценивания измените вопросы. Ученикам передавайте отдельные PDF или экспорт ученического издания.
+
+## Музыкальная практика
+
+[Выберите раздел](https://sardarbekzhakenov.github.io/Kyrgyz-EduBook-Studio/songs.html), нажмите «Открыть песню», затем «Старт». Например, в разделе 11 **My Kyrgyzstan** класс описывает горы и озеро. Включите повтор фразы, спойте её вместе, затем попросите детей заменить одно слово.
+
+[17 текстов и 4 инструментальные дорожки](media/README.md) · [Инструкция по синхронизации](SONGS.md)
+
+![Студия песен с текстом раздела My Kyrgyzstan](docs/screenshots/songs.jpg)
+
+## Планирование уроков
+
+Откройте [конструктор УМК](https://sardarbekzhakenov.github.io/Kyrgyz-EduBook-Studio/umk/) и выберите полный комплект, рабочие листы или планирование. [Инструкция для учителя](umk/README.md).
+
+![Конструктор УМК с предварительным просмотром календарного плана](docs/screenshots/umk.jpg)
+
+## Короткий пример для знакомства с редактором
 
 [Открыть комплект «По тропам Кыргызстана»](examples/README.md) · [Учебник](examples/edubook.json) · [УМК](examples/course.json) · [Текст с таймингом](examples/lake.lrc) · [QR для печати](examples/lake.svg)
 
@@ -56,7 +89,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## Development and checks
 
-Static HTML, CSS and JavaScript. No build step. The repository keeps its original URL so older links remain valid. The root app is Kyrgyz EduBook Studio.
+Static HTML, CSS and JavaScript. The gh-pages branch publishes the classroom tools and audio separately from the full assessment files. No build step. The root app is Kyrgyz EduBook Studio.
 
 | Files | Purpose |
 | --- | --- |
@@ -69,6 +102,7 @@ Static HTML, CSS and JavaScript. No build step. The repository keeps its origina
 Run the following from the repository root with Node.js 18+.
 
 ~~~sh
+node tests/units.cjs
 node tests/book.cjs
 node tests/check.cjs
 node examples/build.cjs --check

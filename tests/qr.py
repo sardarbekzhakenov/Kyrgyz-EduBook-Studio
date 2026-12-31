@@ -5,7 +5,7 @@ def sig(name,out,*args):
  f=getattr(z,'zbar_'+name);f.argtypes=args;f.restype=out;return f
 ptr=c_void_p
 scanner=sig('image_scanner_create',ptr)()
-for url in ['https://raw.githubusercontent.com/sardarbekzhakenov/english-song-3d-studio/main/media/lake.mp3','https://example.org/lesson/1','https://example.org/көл?x=1&song=2','https://example.org/'+'a'*650]:
+for url in ['https://raw.githubusercontent.com/sardarbekzhakenov/Kyrgyz-EduBook-Studio/main/media/lake.mp3','https://example.org/lesson/1','https://example.org/көл?x=1&song=2','https://example.org/'+'a'*650]:
  js=open('vendor/qr.js').read()+'\n'+open('model.js').read()+'\nconst href=link('+json.dumps(url)+');console.log(JSON.stringify([href,qrMatrix(href)]))'
  href,m=json.loads(subprocess.check_output(['node','-e',js]))
  n=(len(m)+8)*6

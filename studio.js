@@ -165,3 +165,23 @@ function frame(now){
   requestAnimationFrame(frame);
 }
 $('demo').click();requestAnimationFrame(frame);
+
+if(typeof units!=='undefined'){
+  units.forEach((unit,i)=>$('unit').append(new Option((i+1)+'. '+unit.title,i)));
+  $('useUnit').onclick=()=>{
+    const item=units[$('unit').value];
+    if(!item){$('unit').focus();return}
+    if($('editor').value!==sample&&!units.some(u=>u.lrc===$('editor').value)&&
+       !confirm('Заменить текущую разметку? Сохраните её в LRC перед заменой.'))return;
+    clearTrack();
+    $('editor').value=item.lrc;
+    url='media/'+item.track+'.mp3';
+    $('track').textContent='Загрузка…';
+    audio.onloadedmetadata=()=>{
+      reset(audio.duration);audio.playbackRate=+$('speed').value;
+      $('track').textContent=item.title+' • '+item.track+'.mp3';
+    };
+    audio.onerror=()=>{if(url){clearTrack();reset(16);$('track').textContent='Не удалось открыть фонограмму. Проверьте папку media.'}};
+    audio.src=url;
+  };
+}
